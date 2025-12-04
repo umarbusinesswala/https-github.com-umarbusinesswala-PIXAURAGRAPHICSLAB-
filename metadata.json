@@ -1,0 +1,7 @@
+{
+  "name": "PIXAURA GRAPHICS LAB",
+  "description": "An all-in-one graphic design suite powered by AI. Create logos, thumbnails, and social media posters with ease.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
